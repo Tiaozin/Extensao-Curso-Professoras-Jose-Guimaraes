@@ -1,4 +1,4 @@
-# Curso de informática básica para as professoras da Escola Municipal José Guimarães
+# Curso de informática básica para as professoras da Escola Municipal José Guimarães 
 
 Curso de extensão realizado por estudantes de Sistemas de Informação do **IFMG Campus São João Evangelista** no dia **18 de novembro de 2026**, a partir das 17h, no **prédio 2 de informática do campus**.
 
